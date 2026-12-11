@@ -1,0 +1,12 @@
+TabletPC — All rights reserved.
+
+The TabletPC source code is proprietary. It is not open source.
+You may not copy, change, share, or sell the source code.
+
+You may use the official TabletPC app files (the .exe for Windows
+and the .apk for Android) as given, for free, on your own devices.
+
+Third-party parts keep their own open-source licenses. See
+THIRD_PARTY_NOTICES.md if present in your copy.
+
+This software is provided "as is", without any warranty of any kind.
