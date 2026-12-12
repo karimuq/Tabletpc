@@ -1,3 +1,6 @@
+
+<img width="512" height="512" alt="icon" src="https://github.com/user-attachments/assets/dd5232a4-cc9e-4886-a325-2f53a65dd777" />
+
 # TabletPC — Android Tablet Remote for Windows PC
 
 Use your Android tablet as a wireless graphics tablet and remote desktop for your Windows PC.
